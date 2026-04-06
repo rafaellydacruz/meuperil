@@ -1,0 +1,18 @@
+{
+    "perfil":{
+        "nome": "rafaelly",
+        "idade": "16 anos"
+    
+    },
+    "escolaridade":{
+        "colegio": "ceopa",
+        "curso": "Ds",
+        "conclusao": "2027"
+
+    },
+    "endereco"{
+        "rua": "loteamento rossa",
+        "bairro": "Bateias",
+        "cep": "83648970-00"
+},
+}
